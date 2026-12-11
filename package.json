@@ -39,7 +39,7 @@
     "oxlint-tsgolint": "^7.0.2005",
     "prettier": "3.6.2",
     "turbo": "2.10.6",
-    "typescript": "5.9.3"
+    "typescript": "7.0.2"
   },
   "engines": {
     "node": ">=20"
